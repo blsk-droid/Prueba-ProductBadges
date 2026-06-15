@@ -1,0 +1,35 @@
+.product-badges-container {
+    position: relative;
+    width: 100%;
+}
+
+.product-badge {
+    position: absolute;
+    padding: 5px 10px;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 3px;
+    z-index: 10;
+    display: inline-block;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.product-badge.badge-top-left {
+    top: 10px;
+    left: 10px;
+}
+
+.product-badge.badge-top-right {
+    top: 10px;
+    right: 10px;
+}
+
+.product-badge.badge-bottom-left {
+    bottom: 10px;
+    left: 10px;
+}
+
+.product-badge.badge-bottom-right {
+    bottom: 10px;
+    right: 10px;
+}
